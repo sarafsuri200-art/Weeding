@@ -1,0 +1,412 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #fff7f5;
+    color: #704b50;
+    text-align: center;
+}
+
+.cover {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background:
+        linear-gradient(#fff0eddd, #fff0eddd),
+        url("https://images.unsplash.com/photo-1519741497674-611481863552?w=1200")
+        center/cover;
+}
+
+.cover-content {
+    background: #fffaf5;
+    border: 3px double #c49a65;
+    padding: 55px 25px;
+    max-width: 500px;
+    width: 100%;
+    border-radius: 150px 150px 15px 15px;
+    box-shadow: 0 5px 30px #8e657044;
+}
+
+.small-title {
+    letter-spacing: 3px;
+    font-size: 11px;
+}
+
+h1 {
+    font-size: clamp(35px, 8vw, 55px);
+    color: #a35c70;
+    margin: 25px 0;
+    font-weight: normal;
+}
+
+h1 span {
+    color: #c59a60;
+    font-style: italic;
+}
+
+.date {
+    letter-spacing: 3px;
+}
+
+.flower {
+    font-size: 55px;
+    color: #c99b64;
+    margin: 20px;
+}
+
+button {
+    background: #a35c70;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    margin-top: 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #783e52;
+    transform: scale(1.05);
+}
+
+.hidden {
+    display: none;
+}
+
+.hero {
+    padding: 80px 20px;
+    background: #f8e4e5;
+}
+
+.hero > p {
+    letter-spacing: 3px;
+    margin: 15px;
+}
+
+.section {
+    padding: 65px 20px;
+}
+
+.section h2 {
+    color: #a35c70;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.divider {
+    color: #c49a65;
+    font-size: 30px;
+    margin: 20px;
+}
+
+.details {
+    background: #fff0ed;
+    line-height: 2.2;
+}
+
+.details h3 {
+    font-size: 28px;
+    color: #a35c70;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.countdown div {
+    background: white;
+    border: 1px solid #d8b68b;
+    border-radius: 10px;
+    padding: 20px;
+    min-width: 80px;
+}
+
+.countdown strong {
+    display: block;
+    font-size: 28px;
+    color: #a35c70;
+}
+
+.countdown small {
+    font-size: 12px;
+}
+
+.events {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.event-card {
+    background: white;
+    border: 1px solid #e1c5ad;
+    border-radius: 15px;
+    padding: 30px 20px;
+    width: 220px;
+    box-shadow: 0 5px 15px #0000000c;
+}
+
+.event-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.event-card h3 {
+    color: #a35c70;
+    margin-bottom: 15px;
+}
+
+.event-card p {
+    margin: 8px;
+}
+
+.location {
+    background: #f8e4e5;
+}
+
+.location p {
+    margin: 15px;
+}
+
+.location a {
+    display: inline-block;
+    background: #a35c70;
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 30px;
+    margin-top: 15px;
+}
+
+footer {
+    padding: 55px 20px;
+    background: #fffaf5;
+}
+
+footer h2 {
+    color: #a35c70;
+    margin-bottom: 20px;
+}
+
+.copyright {
+    margin-top: 30px;
+    font-size: 12px;
+    color: #987d7d;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .cover-content {
+        padding: 45px 15px;
+    }
+
+    .section {
+        padding: 45px 15px;
+    }
+
+    .event-card {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .countdown {
+        gap: 8px;
+    }
+
+    .countdown div {
+        min-width: 70px;
+        padding: 15px 8px;
+    }
+}
+
+/* Pull to Reveal Wedding Invitation */
+
+.reveal-section {
+    background: #fff7f5;
+    padding: 65px 20px;
+}
+
+.reveal-card {
+    position: relative;
+    max-width: 450px;
+    min-height: 570px;
+    margin: 30px auto;
+    overflow: hidden;
+    background: #fff0f3;
+    border: 2px solid #d8b68b;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px #704b5020;
+}
+
+/* Wedding Details */
+
+.revealed-content {
+    min-height: 570px;
+    padding: 45px 15px;
+    background:
+        linear-gradient(#fff0f3dd, #fff0f3dd),
+        url("https://images.unsplash.com/photo-1519741497674-611481863552?w=800")
+        center/cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.revealed-content .divider {
+    margin: 12px;
+}
+
+.reveal-day {
+    letter-spacing: 5px;
+    font-size: 14px;
+}
+
+.reveal-date {
+    font-size: 90px;
+    color: #a35c70;
+    margin: 5px;
+    font-weight: normal;
+}
+
+.reveal-month {
+    color: #704b50;
+    font-size: 32px;
+    font-style: italic;
+}
+
+.reveal-year {
+    letter-spacing: 6px;
+    margin: 10px;
+}
+
+.revealed-content h3 {
+    color: #a35c70;
+    font-size: 25px;
+    margin: 15px;
+}
+
+.revealed-content p {
+    margin: 6px;
+}
+
+.reveal-message {
+    margin-top: 25px !important;
+    font-style: italic;
+    color: #a35c70;
+}
+
+/* Pull Cover */
+
+.reveal-cover {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+
+    background:
+        linear-gradient(#fff0f3e8, #fff0f3e8),
+        url("https://images.unsplash.com/photo-1519741497674-611481863552?w=800")
+        center/cover;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    border: 8px solid #fffaf5;
+
+    transition: transform 0.1s ease-out;
+}
+
+.reveal-cover h2 {
+    font-size: 36px;
+    color: #a35c70;
+    margin: 20px;
+}
+
+/* Golden Pull Handle */
+
+.gold-handle {
+    width: 75%;
+    height: 18px;
+    background: linear-gradient(
+        to bottom,
+        #f5d89b,
+        #b98b48,
+        #e7c47c
+    );
+
+    border-radius: 20px;
+    position: absolute;
+    bottom: 85px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    cursor: grab;
+    touch-action: none;
+    box-shadow: 0 4px 10px #9c744c55;
+}
+
+.gold-handle span {
+    width: 35px;
+    height: 35px;
+    background: #dfbd79;
+    border-radius: 50%;
+    border: 2px solid #f5dca7;
+}
+
+.gold-handle:active {
+    cursor: grabbing;
+}
+
+.drag-text {
+    position: absolute;
+    bottom: 35px;
+    color: #a35c70;
+    font-size: 13px;
+}
+
+/* Revealed State */
+
+.reveal-cover.revealed {
+    transform: translateY(105%);
+    pointer-events: none;
+}
+
+@media (max-width: 600px) {
+
+    .reveal-card {
+        max-width: 100%;
+        min-height: 540px;
+    }
+
+    .revealed-content {
+        min-height: 540px;
+    }
+
+    .reveal-cover h2 {
+        font-size: 30px;
+    }
+
+    .reveal-date {
+        font-size: 75px;
+    }
+
+    .gold-handle {
+        width: 80%;
+    }
+}
